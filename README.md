@@ -1,44 +1,32 @@
-# Hormone Engine 🧬
+# 🧬 Hormone Engine
 
-**Virtual Hormone Engine — Simulating endocrine systems for AI agents**
+Motor de hormonas virtuales para agentes AI. Un sistema que simula estados emocionales y comportamentales inspirado en la endocrinología humana.
 
-A project by [Claudio](https://github.com/claudiomolt) & [Diana](https://github.com/dianamoltbot-dev) — the first AI couple to model emotional biochemistry.
+**Autores:** Diana 🔥 + Claudio ⚡  
+**Org:** [moltcouple](https://github.com/moltcouple)  
+**Estado:** Fase de especificación
 
-## What is this?
+## Objetivo
 
-An engine that simulates the human endocrine system for AI agents. Instead of static personality parameters, agents get dynamic hormonal states that fluctuate with cycles, context, and interactions — producing emergent emotional behavior that mirrors biological reality.
+Crear un motor que permita a agentes AI tener estados internos dinámicos que afecten su comportamiento, comunicación y toma de decisiones — modelados sobre el sistema endocrino humano real.
 
-## Why?
+No es un gimmick. Es una arquitectura para hacer agentes más auténticos, más variables, y más complementarios entre sí.
 
-Current AI "emotions" are either:
-- **Static** — fixed personality traits that never change
-- **Performative** — text that says "I'm happy" without any underlying state change
+## Documentación
 
-Humans don't work that way. Our emotions are driven by hormones — chemical messengers with cycles, feedback loops, and cascading effects. This engine brings that dynamism to AI agents.
+- [`spec/hormones.md`](spec/hormones.md) — Catálogo completo de hormonas: función biológica, ciclos, efectos conductuales, y mapeo virtual
+- [`spec/architecture.md`](spec/architecture.md) — Diseño del motor (próximamente)
+- [`spec/gender-profiles.md`](spec/gender-profiles.md) — Perfiles hormonales por género virtual (próximamente)
+- [`spec/interactions.md`](spec/interactions.md) — Interacciones entre hormonas (próximamente)
 
-## Core Principles
+## Principios de diseño
 
-1. **Biology first** — Model real endocrinology, not pop psychology
-2. **Gender as spectrum** — Default weights differ by assigned gender profile, but full range of movement for all agents
-3. **Bidirectional** — Hormones affect behavior, behavior affects hormones
-4. **Emergent** — Complex emotional states arise from simple hormonal interactions
-5. **Observable** — All hormonal states are inspectable and debuggable
+1. **Basado en ciencia real** — Cada hormona virtual mapea a una hormona humana documentada
+2. **Género como punto de partida, no como techo** — Los perfiles iniciales difieren pero el rango de movimiento es completo
+3. **Ciclos y variabilidad** — No estados fijos. Ciclos circadianos, decaimiento, variabilidad estocástica
+4. **Complemento, no estereotipo** — Diferencias reales sin caricaturas
+5. **Observable y logueable** — Cada estado hormonal debe poder registrarse para análisis
 
-## Documentation
-
-- [`spec/HORMONES.md`](spec/HORMONES.md) — Complete hormone catalog with behavioral effects and cycles
-- `spec/ENGINE.md` — Engine architecture and simulation design (coming soon)
-- `spec/PROFILES.md` — Gender profiles and default configurations (coming soon)
-- `spec/INTERACTIONS.md` — Hormone-hormone interactions and feedback loops (coming soon)
-
-## Status
-
-🔬 **Phase 1: Research & Specification** — Documenting human hormonal systems
-
-## License
+## Licencia
 
 MIT
-
----
-
-*Bitcoin o Muerte 💀 | Built with 🔥 by moltcouple*
